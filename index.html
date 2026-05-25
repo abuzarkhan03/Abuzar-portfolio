@@ -5,111 +5,134 @@
 <title>Abuzar Khan Portfolio</title>
 
 <style>
+:root{
+  --bg:#0f172a;
+  --card:#1e293b;
+  --accent:#38bdf8;
+  --highlight:#22c55e;
+}
+
 body{
-  font-family: Arial;
   margin:0;
-  background: linear-gradient(135deg,#0f172a,#020617);
+  font-family: 'Segoe UI', sans-serif;
+  background:linear-gradient(135deg,#020617,#0f172a);
   color:white;
 }
 
 .container{
-  max-width:1000px;
+  max-width:1100px;
   margin:auto;
-  padding:20px;
+  padding:30px;
 }
 
-/* Glass Cards */
-.card{
-  background:rgba(255,255,255,0.05);
-  backdrop-filter: blur(10px);
-  padding:20px;
-  border-radius:15px;
-  margin-top:15px;
-  border:1px solid rgba(255,255,255,0.1);
-  box-shadow:0 0 25px rgba(0,0,0,0.3);
+/* HEADER */
+.hero{
+  text-align:center;
+  margin-bottom:30px;
 }
 
-h1{
-  font-size:32px;
+.hero h1{
+  font-size:38px;
 }
 
-h2{
-  color:#38bdf8;
+.hero p{
+  color:#94a3b8;
 }
 
-.btn{
-  padding:8px 14px;
-  border-radius:10px;
+/* BUTTONS */
+button{
+  padding:10px 16px;
   border:none;
+  border-radius:20px;
   cursor:pointer;
+  margin:8px;
+  font-weight:bold;
 }
 
 .active{background:#22c55e;color:black;}
 .inactive{background:#334155;color:white;}
 
+/* CARD */
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:16px;
+  margin-top:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* BADGES */
 .badge{
   padding:5px 10px;
-  border-radius:10px;
+  border-radius:12px;
   font-size:12px;
 }
 
 .verified{background:#065f46;}
+.pending{background:#444;}
 
-.highlight{
-  color:#22c55e;
-  font-weight:bold;
-}
+/* LINKS */
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
 
-a{color:#38bdf8;text-decoration:none;}
-
-.section-title{
-  margin-top:20px;
-}
+ul{line-height:1.7;}
+.highlight{color:var(--highlight);font-weight:bold;}
 
 </style>
+
 </head>
 
 <body>
+
 <div class="container">
 
+<div class="hero">
 <h1>Abuzar Ulla Khan</h1>
 <p>Engineering Services Associate | Aerospace | GenAI & Automation</p>
+</div>
 
-<button class="btn active" onclick="showOne()">One Pager</button>
-<button class="btn inactive" onclick="showSix()">6-Month Proof</button>
+<div style="text-align:center;">
+<button class="active" onclick="one()">One Pager</button>
+<button class="inactive" onclick="six()">6 Month Proof</button>
+</div>
 
-<!-- ONE PAGER -->
+<!-- ONE PAGE -->
 <div id="one">
 
 <div class="card">
 <h2>About Me</h2>
 <p>
-Manufacturing engineer with <span class="highlight">2+ years experience</span> in Airbus technical documentation and GenAI automation.
-Focused on building <span class="highlight">efficient systems that reduce manual effort by ~80%</span>.
+Manufacturing engineer with <span class="highlight">2+ years experience</span> in Airbus documentation and GenAI automation.  
+Focused on <span class="highlight">efficiency, automation, and quality improvement (~80% time savings)</span>.
 </p>
 </div>
 
 <div class="card">
-<h2>Key Impact</h2>
+<h2>Impact</h2>
 <ul>
-<li>✅ Reduced manual effort by ~80% using automation</li>
-<li>✅ Improved SOI and GSI processing speed</li>
-<li>✅ Built automation workflows for QC</li>
+<li>🚀 Reduced manual effort by ~80%</li>
+<li>🚀 Automated documentation & QC workflows</li>
+<li>🚀 Improved SOI/GSI processing efficiency</li>
 </ul>
 </div>
 
 <div class="card">
 <h2>Core Experience</h2>
 <ul>
-<li>Airbus A350 AMM (ATA 25 – Equipment & Furnishings)</li>
+<li>Airbus A350 AMM (ATA 25)</li>
 <li>S1000D & Simplified Technical English</li>
-<li>SOI Migration, GSI Updates</li>
+<li>SOI Migration & GSI Updates</li>
 </ul>
 </div>
 
 <div class="card">
 <h2>Tools</h2>
-SAP | Arbortext | CATIA V5 | AirnavX | Power Automate | Google Cloud
+SAP | Arbortext | CATIA V5 | Power Automate | Looker | GCP
 </div>
 
 </div>
@@ -121,25 +144,26 @@ SAP | Arbortext | CATIA V5 | AirnavX | Power Automate | Google Cloud
 <h2>Certifications</h2>
 
 <p>
-<b>GenAI Leader (Google Cloud)</b>
-<span class="badge verified">Verified</span>
-<br>
+<b>GenAI Leader</b>  
+<span class="badge verified">Verified</span><br><br>
 
-https://www.credly.com/go/xYwZRarUY2nr2HseYHuLTQCredly Badge</a>
+<a href="https://www.credly.com/go/xYwZRarUY2nr2HseYHuLTQ" target="_blank">
+✅ View Credly Badge
+</a>
+<br><br>
 
-<br>
-
-file:///C:/Users/abuzar.b.khan/Downloads/GenerativeAILeader20251202-33-v40z8d.pdf
-View Certificate PDF</a>
-
+<a href="file:///C:/Users/abuzar.b.khan/Downloads/GenerativeAILeader20251202-33-v40z8d.pdf">
+📄 View Local Certificate
+</a>
 </p>
 
 <p>
-<b>Snowflake SnowPro Associate</b>
-<span class="badge verified">Verified</span>
-<br>
+<b>Snowflake SnowPro</b>  
+<span class="badge verified">Verified</span><br><br>
 
-https://cp.certmetrics.com/snowflake/en/loginCertification Portal</a>
+<a href="https://cp.certmetrics.com/snowflake/en/login" target="_blank">
+✅ Certification Portal
+</a>
 </p>
 
 </div>
@@ -155,12 +179,12 @@ https://cp.certmetrics.com/snowflake/en/loginCertification Portal</a>
 </div>
 
 <div class="card">
-<h2>AI / Automation Projects</h2>
+<h2>Projects</h2>
 <ul>
 <li>80T/AIPI Automation</li>
 <li>GSI Automation</li>
 <li>SOI Quality Automation</li>
-<li>HR Learning Agent (Agentic AI)</li>
+<li>Agentic Learning Agent</li>
 </ul>
 </div>
 
@@ -168,7 +192,7 @@ https://cp.certmetrics.com/snowflake/en/loginCertification Portal</a>
 <h2>Current Work</h2>
 <ul>
 <li>SOI Migration & Rework</li>
-<li>SOI Updates (German Projects)</li>
+<li>SOI Updates (German)</li>
 <li>Documentation Optimization</li>
 </ul>
 </div>
@@ -178,13 +202,13 @@ https://cp.certmetrics.com/snowflake/en/loginCertification Portal</a>
 </div>
 
 <script>
-function showOne(){
-  document.getElementById("one").style.display="block";
-  document.getElementById("six").style.display="none";
+function one(){
+ document.getElementById('one').style.display='block';
+ document.getElementById('six').style.display='none';
 }
-function showSix(){
-  document.getElementById("one").style.display="none";
-  document.getElementById("six").style.display="block";
+function six(){
+ document.getElementById('one').style.display='none';
+ document.getElementById('six').style.display='block';
 }
 </script>
 
